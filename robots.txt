@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Craig1Madzime.github.io/sitemap.xml
