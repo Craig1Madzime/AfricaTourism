@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Africa Tourism Agency — Hotels, Guest Houses & Lodges</title>
+<meta name="description" content="Browse hotels, guest houses and lodges across Botswana with clear pricing, real photos, facilities, guest reviews and Google Maps directions for every stay.">
+<link rel="canonical" href="https://africatourismagency.me/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://africatourismagency.me/">
+<meta property="og:title" content="Africa Tourism Agency — Hotels, Guest Houses & Lodges">
+<meta property="og:description" content="Browse hotels, guest houses and lodges across Botswana with clear pricing, real photos, facilities, guest reviews and Google Maps directions for every stay.">
+<meta property="og:image" content="https://africatourismagency.me/images/preview.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Africa Tourism Agency",
+  "url": "https://africatourismagency.me/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Africa Tourism Agency",
+  "url": "https://africatourismagency.me/",
+  "logo": "https://africatourismagency.me/logo-512.png"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+:root{
+  --bg:#1B1912; --bg-alt:#232017; --panel:#262319;
+  --ink:#ECE4D4; --ink-soft:#B9AF9A;
+  --green:#8FAE86; --green-dark:#6E8C66;
+  --gold:#D7B673; --gold-soft:#E6CB92;
+  --line:#3A3425;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:"EB Garamond",Garamond,Georgia,serif; font-size:18px; line-height:1.6;}
+a{color:inherit}
+h1,h2,h3{font-weight:600; margin:0 0 .4em}
+p{margin:0 0 1em}
+.container{max-width:1080px; margin:0 auto; padding:0 28px}
+header.site{position:sticky; top:0; z-index:5; background:var(--bg-alt); border-bottom:1px solid var(--line);}
+.nav{display:flex; align-items:center; justify-content:space-between; padding:16px 28px; max-width:1080px; margin:0 auto; flex-wrap:wrap; gap:10px}
+.brand{font-size:22px; font-weight:600; text-decoration:none; display:inline-flex; align-items:center; gap:10px;}
+.logo-mark{width:32px; height:32px; flex-shrink:0;}
+.brand em{font-style:italic; color:var(--gold); font-weight:500}
+.nav ul{list-style:none; display:flex; gap:26px; margin:0; padding:0; flex-wrap:wrap}
+.nav a.navlink{text-decoration:none; font-size:16.5px; color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:3px; cursor:pointer}
+.nav a.navlink.active, .nav a.navlink:hover{color:var(--ink); border-color:var(--gold)}
+.hero{padding:64px 0 48px; display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(34px,5vw,54px); line-height:1.12; max-width:14ch}
+.hero p.lede{font-size:20px; color:var(--ink-soft); max-width:46ch}
+.btnrow{display:flex; gap:16px; margin-top:22px; flex-wrap:wrap}
+.btn{display:inline-block; padding:12px 24px; border:1px solid var(--green); text-decoration:none; color:var(--panel); background:var(--green); font-size:16px; border-radius:2px; cursor:pointer; font-family:inherit}
+.btn.ghost{background:transparent; color:var(--ink); border-color:var(--line)}
+.btn:hover{background:var(--green-dark); border-color:var(--green-dark)}
+.btn.ghost:hover{border-color:var(--ink)}
+.hero-art{border:1px solid var(--line); background:var(--panel); padding:10px}
+.hero-art svg{width:100%; height:auto; display:block}
+.hero-art video{width:100%; height:auto; display:block}
+section.block{padding:40px 0}
+.rule{border:0; border-top:1px solid var(--line); margin:0}
+.section-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:22px; flex-wrap:wrap}
+.section-head h2{font-size:28px}
+.section-head p{color:var(--ink-soft); margin:0}
+.stay-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:22px}
+.stay-card{border:1px solid var(--line); background:var(--panel); display:flex; flex-direction:column; content-visibility:auto; contain-intrinsic-size:auto 560px}
+.stay-media{border-bottom:1px solid var(--line); background:var(--bg-alt); overflow:hidden}
+.stay-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:3px}
+.stay-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--bg-alt)}
+.stay-gallery img:last-child:nth-child(odd){grid-column:1/-1}
+.stay-media svg{width:100%;aspect-ratio:4/3;display:block}
+@media(max-width:520px){.stay-gallery{grid-template-columns:1fr}.stay-gallery img{max-height:260px}}
+.stay-body{padding:16px 18px 18px; display:flex; flex-direction:column; gap:4px}
+.stay-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+.stay-top h3{font-size:19px}
+.stay-price{color:var(--gold); white-space:nowrap; font-size:17px}
+.stay-rating{font-size:15px;color:var(--gold);margin:0 0 4px}.stay-rating span{color:var(--ink-soft);font-size:14px}
+.stay-type{color:var(--ink-soft); font-style:italic; font-size:15.5px; margin:0 0 6px}
+.stay-desc{font-size:15.5px}
+.stay-location{font-size:14.5px;color:var(--ink-soft);margin:4px 0 0}
+.stay-contact{font-size:14.5px;color:var(--ink-soft);margin:5px 0 0}
+.stay-social{margin:8px 0;color:var(--muted,#64748b)}.stay-social a{font-weight:600;color:var(--accent,#176b55);text-decoration:underline;text-underline-offset:2px}
+.stay-contact a{color:var(--green);text-decoration:none;white-space:nowrap}.stay-contact a:hover{text-decoration:underline}
+.map-link{align-self:flex-start;display:inline-block;margin-top:9px;padding:7px 11px;border:1px solid var(--green);color:var(--green);text-decoration:none;font-size:14px}
+.map-link:hover{background:var(--green);color:var(--panel)}
+
+ul.chips{list-style:none; display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:6px 0 2px}
+ul.chips li{font-size:13.5px; color:var(--ink-soft); border:1px solid var(--line); padding:3px 9px; border-radius:2px}
+.link-btn{align-self:flex-start; border:0; background:none; color:var(--ink-soft); text-decoration:underline; font-family:inherit; font-size:14px; cursor:pointer; padding:4px 0; margin-top:4px}
+.link-btn:hover{color:var(--ink)}
+.empty{border:1px dashed var(--line); padding:28px; color:var(--ink-soft); text-align:center}
+.about-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:48px}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}}
+blockquote{font-style:italic; font-size:22px; color:var(--green); border-left:2px solid var(--gold); padding-left:18px; margin:24px 0}
+ul.principles{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px}
+ul.principles li{padding-left:16px; position:relative}
+ul.principles li::before{content:""; position:absolute; left:0; top:9px; width:6px; height:6px; background:var(--gold)}
+.svc-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line)}
+.svc-card{background:var(--panel); padding:22px}
+.svc-card h3{font-size:18.5px}
+.svc-card p{color:var(--ink-soft); font-size:15.5px; margin:0}
+details.faq{border-bottom:1px solid var(--line); padding:14px 0}
+details.faq summary{cursor:pointer; font-size:18.5px; list-style:none; display:flex; justify-content:space-between; align-items:center}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+"; color:var(--gold); font-size:22px; margin-left:12px}
+details.faq[open] summary::after{content:"\2212"}
+details.faq p{margin-top:10px; color:var(--ink-soft)}
+.add-toggle{margin-bottom:20px}
+form.add-form{border:1px solid var(--line); background:var(--panel); padding:22px; display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:28px}
+@media (max-width:620px){form.add-form{grid-template-columns:1fr}}
+form.add-form .full{grid-column:1/-1}
+form.add-form label{display:flex; flex-direction:column; gap:6px; font-size:15px; color:var(--ink-soft)}
+form.add-form input, form.add-form select, form.add-form textarea{font-family:inherit; font-size:16px; padding:9px 10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); border-radius:2px}
+form.add-form textarea{min-height:70px; resize:vertical}
+.form-actions{grid-column:1/-1; display:flex; gap:12px; align-items:center}
+.hint{font-size:13.5px; color:var(--ink-soft)}
+select.filter{font-family:inherit; font-size:15px; padding:8px 10px; border:1px solid var(--line); background:var(--panel); color:var(--ink); border-radius:2px}
+footer.site{border-top:1px solid var(--line); background:var(--bg-alt); padding:30px 0; color:var(--ink-soft); font-size:15px}
+footer.site .container{display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px}
+footer.site a{text-decoration:none; color:var(--ink-soft)}
+footer.site a:hover{color:var(--ink)}
+.notice{background:var(--bg-alt); border:1px solid var(--line); padding:10px 16px; font-size:14px; color:var(--ink-soft); text-align:center}
+.chat-fab{position:fixed; right:18px; bottom:18px; z-index:20; width:56px; height:56px; border-radius:50%; background:var(--green); color:var(--panel); border:1px solid var(--green); display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 3px 10px rgba(0,0,0,.2); transition:transform .18s ease, background .18s ease;}
+.chat-fab svg{width:26px; height:26px}
+.chat-fab:hover{background:var(--green-dark); transform:scale(1.07)}
+.chat-panel{position:fixed; right:18px; bottom:84px; z-index:20; width:320px; max-width:calc(100vw - 36px); max-height:62vh; background:var(--panel); border:1px solid var(--line); display:flex; flex-direction:column; transform-origin:bottom right; opacity:0; visibility:hidden; transform:scale(.85) translateY(14px); pointer-events:none; transition:opacity .18s ease, transform .18s ease, visibility 0s linear .18s;}
+.chat-panel.open{opacity:1; visibility:visible; transform:scale(1) translateY(0); pointer-events:auto; transition:opacity .18s ease, transform .18s ease;}
+.chat-head{display:flex; justify-content:space-between; align-items:center; padding:10px 14px; border-bottom:1px solid var(--line); font-size:15.5px;}
+.chat-head button{background:none; border:0; font-size:22px; cursor:pointer; color:var(--ink-soft); line-height:1;}
+.chat-body{flex:1; overflow-y:auto; padding:12px 14px; display:flex; flex-direction:column; gap:10px; font-size:15px;}
+.chat-msg{max-width:85%; padding:8px 11px; border:1px solid var(--line);}
+.chat-msg.user{align-self:flex-end; background:var(--bg-alt);}
+.chat-msg.bot{align-self:flex-start; background:var(--bg);}
+.chat-form{display:flex; border-top:1px solid var(--line);}
+.chat-form input{flex:1; border:0; padding:10px 12px; font-family:inherit; font-size:15px; background:var(--panel); color:var(--ink);}
+.chat-form button{border:0; background:var(--green); color:var(--panel); padding:0 16px; font-family:inherit; cursor:pointer;}
+.exp-intro{max-width:62ch; color:var(--ink-soft)}
+.exp-feature{border:1px solid var(--line); background:var(--panel); margin-bottom:22px}
+.exp-feature img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block; background:var(--bg-alt)}
+.exp-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:22px}
+.exp-card{border:1px solid var(--line); background:var(--panel); margin:0; display:flex; flex-direction:column}
+.exp-card img{width:100%; aspect-ratio:4/3; object-fit:cover; display:block; border-bottom:1px solid var(--line); background:var(--bg-alt)}
+.exp-feature figcaption,.exp-card figcaption{padding:14px 18px 16px}
+.exp-feature h3,.exp-card h3{font-size:19px; margin:0 0 4px}
+.exp-feature p,.exp-card p{font-size:15.5px; color:var(--ink-soft); margin:0}
+.exp-feature{margin-bottom:22px}
+</style>
+</head>
+<body>
+<header class="site">
+  <nav class="nav">
+    <a href="javascript:void(0)" class="brand" onclick="go('home')"><svg class="logo-mark" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="none" stroke="var(--gold)" stroke-width="1.6"/><circle cx="30" cy="23" r="9" fill="var(--gold-soft)"/><path d="M3 40 Q20 28 30 36 T57 31 V57 H3 Z" fill="var(--green)"/><path d="M3 47 Q20 39 30 45 T57 40 V57 H3 Z" fill="var(--green-dark)"/><path d="M17 40 L17 25 M17 25 L11 32 M17 25 L23 32" stroke="var(--panel)" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><span>Africa <em>Tourism Agency</em></span></a>
+    <ul>
+      <li><a class="navlink" onclick="go('home')">Home</a></li>
+      <li><a class="navlink" onclick="go('about')">About</a></li>
+      <li><a class="navlink" onclick="go('services')">Services</a></li>
+      <li><a class="navlink" onclick="go('accommodations')">Stays</a></li>
+      <li><a class="navlink" onclick="go('experiences')">Experiences</a></li>
+      <li><a class="navlink" onclick="go('faq')">FAQ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="app" class="container"></main>
+
+<footer class="site">
+  <div class="container">
+    <span>&copy; <span id="yr"></span> Africa Tourism Agency &nbsp;·&nbsp; <a href="tel:+26774332787">+267 74 332 787</a> &nbsp;·&nbsp; <a href="tel:+26772548612">+267 72 548 612</a> &nbsp;·&nbsp; <a href="mailto:africatourismworldwide@gmail.com">africatourismworldwide@gmail.com</a></span>
+    <span><a onclick="go('accommodations')" style="cursor:pointer">Browse stays</a> &nbsp;·&nbsp; <a onclick="go('faq')" style="cursor:pointer">Questions</a></span>
+  </div>
+</footer>
+
+<button id="chatToggle" class="chat-fab" aria-label="Open chat">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-6h4v6"/></svg>
+</button>
+<div id="chatPanel" class="chat-panel" aria-hidden="true">
+  <div class="chat-head"><span>Ask Africa Tourism Agency</span><button id="chatClose" aria-label="Close chat">&times;</button></div>
+  <div id="chatBody" class="chat-body"></div>
+  <form id="chatForm" class="chat-form">
+    <input id="chatInput" type="text" placeholder="Ask about a stay, price or facility…" autocomplete="off">
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<script>
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function heroArt(){
+  return `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="300" fill="var(--bg-alt)"/>
+    <circle cx="300" cy="80" r="42" fill="var(--gold-soft)" opacity="0.8"/>
+    <path d="M0 210 Q100 160 200 205 T400 190 V300 H0 Z" fill="var(--green)" opacity="0.9"/>
+    <path d="M0 240 Q120 200 220 235 T400 220 V300 H0 Z" fill="var(--green-dark)"/>
+    <path d="M70 210 L70 150 M70 150 L45 170 M70 150 L95 170 M70 160 L50 178 M70 160 L90 178" stroke="var(--panel)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M250 230 L250 160 L300 160 L300 230 M260 230 L260 190 L275 190 L275 230" stroke="var(--panel)" stroke-width="3" fill="none"/>
+  </svg>`;
+}
+function typeIcon(type){
+  const t=(type||'').toLowerCase();
+  if(t.includes('lodge')) return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="120" fill="var(--bg-alt)"/><path d="M20 70 L60 35 L100 70" stroke="var(--green)" stroke-width="2.5" fill="none"/><rect x="30" y="70" width="60" height="30" fill="none" stroke="var(--green)" stroke-width="2.5"/><rect x="52" y="80" width="16" height="20" fill="none" stroke="var(--gold)" stroke-width="2"/></svg>`;
+  if(t.includes('guest')) return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="120" fill="var(--bg-alt)"/><rect x="28" y="50" width="64" height="48" fill="none" stroke="var(--green)" stroke-width="2.5"/><path d="M22 50 L60 26 L98 50" stroke="var(--green)" stroke-width="2.5" fill="none"/><line x1="60" y1="58" x2="60" y2="98" stroke="var(--gold)" stroke-width="2"/><rect x="35" y="60" width="14" height="14" fill="none" stroke="var(--gold)" stroke-width="2"/><rect x="71" y="60" width="14" height="14" fill="none" stroke="var(--gold)" stroke-width="2"/></svg>`;
+  return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><rect width="120" height="120" fill="var(--bg-alt)"/><rect x="34" y="24" width="52" height="74" fill="none" stroke="var(--green)" stroke-width="2.5"/><line x1="34" y1="98" x2="86" y2="98" stroke="var(--green)" stroke-width="2.5"/>${[0,1,2,3].map(r=>`<line x1="40" y1="${36+r*14}" x2="80" y2="${36+r*14}" stroke="var(--gold)" stroke-width="1.5"/>`).join('')}${[0,1,2].map(c=>`<line x1="${44+c*16}" y1="30" x2="${44+c*16}" y2="94" stroke="var(--gold)" stroke-width="1.5"/>`).join('')}</svg>`;
+}
+
+const FAQS=[
+  ["How do I check availability and rates?","Open the Stays page to see current pricing for every hotel, guest house and lodge in the collection. For live availability, call or email us and we will confirm within a day."],
+  ["Are the listed prices per night or per stay?","All prices shown are per night, per room, unless a listing says otherwise."],
+  ["Can I add my own property to the collection?","Listings are managed directly by Africa Tourism Agency — reach out using the contact details below to be added."],
+  ["What is the difference between a guest house and a lodge in this collection?","A guest house is a smaller, home-style property. A lodge sits on larger grounds, often nature-facing. Hotels offer the fullest range of on-site services."],
+  ["Do properties offer airport transfers?","Many do — check each listing's facilities, or see the Services page."],
+  ["How are new listings reviewed before they appear?","Each listing is added directly by its property or an editor, who keeps the pricing and facilities shown here current."]
+];
+const SERVICES=[
+  ["Reservations & Concierge","Call or message us on +267 74 332 787 or +267 72 548 612, or email africatourismworldwide@gmail.com, and we will help you compare stays and confirm availability."],
+  ["Airport & Local Transfers","Arrange pick-up and drop-off between the airport and your chosen property."],
+  ["Event & Conference Hosting","Properties in the collection host meetings, weddings and conferences of varying size."],
+  ["Group & Corporate Bookings","Block bookings for teams, tour groups and wedding parties."],
+  ["Extended Stay Packages","Weekly and monthly rates for guests staying beyond the usual short visit."],
+  ["Local Experience Curation","Recommendations for dining, game drives, cultural sites and day trips near each stay."]
+];
+const SEED=[
+{id:'glorious-home-guest-house',name:'Glorious Home Guest House',type:'Guest House',price:'P400 – P650 / night',description:'Comfortable, well-furnished rooms with a choice of three room types: Standard bedroom P400/night, Double bedroom P550/night, Executive bedroom P650/night.',facilities:'Swimming pool, Free WiFi, Secure parking, En-suite bathrooms, Air conditioning, Room service',location:'Glorious Home Guesthouse, Borite Hill, Rasesa Village, Kgatleng District, Botswana',contactNumbers:['+267 71 402 271','+267 71640919'],images:['images/site-01.webp','images/site-02.webp','images/site-03.webp','images/site-04.webp']},
+{id:'protea-hotel-pretoria-loftus-park',name:'Protea Hotel Pretoria Loftus Park (South Africa)',type:'Hotel',price:'From R1,415 / night',description:'A 4-star hotel near Loftus Park in Pretoria.',facilities:'Business facilities',location:'Protea Hotel Pretoria Loftus Park, Pretoria, South Africa',images:['images/site-05.webp']},,,
+{id:'sanctuary-mandela',name:'Sanctuary Mandela (South Africa)',type:'Hotel',price:'From R3,117 / night',description:'A 5-star heritage boutique hotel linked to Nelson Mandela\'s history, in Johannesburg.',facilities:'Garden pool, Heritage property',location:'Sanctuary Mandela, Johannesburg, South Africa',images:['images/site-06.webp']},,,
+{id:'african-pride-melrose-arch',name:'African Pride Melrose Arch, Autograph Collection (South Africa)',type:'Hotel',price:'From R5,916 / night',description:'A 5-star hotel in the Melrose Arch precinct of Johannesburg.',facilities:'On-site dining, Modern rooms',location:'African Pride Melrose Arch, Johannesburg, South Africa',images:['images/site-07.webp']},,,
+{id:'bnb-on-buckingham',name:'B&B on Buckingham (South Africa)',type:'Guest House',price:'From R1,297 / night',description:'A 4-star guesthouse in Johannesburg.',facilities:'Breakfast included',location:'B&B on Buckingham, Johannesburg, South Africa',images:['images/site-08.webp']},,,
+{id:'mount-nelson-belmond-hotel',name:'Mount Nelson, A Belmond Hotel (South Africa)',type:'Hotel',price:'From R20,110 / night',description:'A legendary 5-star heritage hotel known for its pink facade and lush gardens, below Table Mountain. Tel: +27 21 483 1000',facilities:'Iconic gardens, Pool, Heritage property',location:'Mount Nelson A Belmond Hotel, Cape Town, South Africa',images:['images/site-09.webp']},,,
+{id:'labotessa-luxury-boutique-hotel',name:'Labotessa Luxury Boutique Hotel (South Africa)',type:'Hotel',price:'R30,806 / night',description:'A 5-star boutique hotel in a historic Cape Town townhouse. Tel: +27 21 010 6600',facilities:'Boutique decor, Central location',location:'Labotessa Luxury Boutique Hotel, Cape Town, South Africa',images:['images/site-10.webp']},,,
+{id:'pepperclub-hotel',name:'Pepperclub Hotel (South Africa)',type:'Hotel',price:'R11,558 / night',description:'A 5-star hotel in the Cape Town CBD with mountain views. Tel: +27 21 812 8888',facilities:'City center location, Rooftop lounge',location:'Pepperclub Hotel, Cape Town, South Africa',images:['images/site-11.webp']},,,
+{id:'radisson-cape-town-foreshore',name:'Radisson Hotel Cape Town Foreshore (South Africa)',type:'Hotel',price:'R2,810 / night',description:'A 4-star hotel on the Cape Town Foreshore. Tel: +27 21 427 4800',facilities:'City center location, Business facilities',location:'Radisson Hotel Cape Town Foreshore, Cape Town, South Africa',images:['images/site-12.webp']},,,
+{id:'okaukuejo-resort',name:'Okaukuejo Resort (Namibia)',type:'Hotel',price:'N$2,500–4,500 / night',description:'Located directly inside Etosha National Park, with chalets overlooking a floodlit waterhole for 24/7 wildlife viewing. Rooms are basic.',facilities:'Chalets overlooking a floodlit waterhole, 24/7 wildlife viewing',location:'Okaukuejo Resort, Etosha National Park, Namibia',images:['images/site-13.webp']},,,
+{id:'larochelle-guesthouse',name:'Larochelle Guesthouse (Namibia)',type:'Guest House',price:'N$1,017 / night',description:'A central Keetmanshoop guesthouse with convenient main-road access between Windhoek and South Africa.',facilities:'Seven well-equipped rooms, Main-road access',location:'Larochelle Guesthouse, Keetmanshoop, Namibia',images:['images/site-14.webp']},,,
+{id:'quiver-inn-guesthouse',name:'Quiver Inn Guesthouse (Namibia)',type:'Guest House',price:'N$1,697 / night',description:'An airy guesthouse near the Quiver Tree Forest with kitchenettes and a patio.',facilities:'Kitchenettes, Patio, Breakfast on request',location:'Quiver Inn Guesthouse, Keetmanshoop, Namibia',images:['images/site-15.webp']},,,
+{id:'horus-guesthouse',name:'Horus Guesthouse (Namibia)',type:'Guest House',price:'N$1,129 / night',description:'A quiet guesthouse in the Mersig neighborhood with an on-site restaurant and self-catering area.',facilities:'Private rooms, On-site restaurant, Self-catering area',location:'Horus Guesthouse, Mersig, Walvis Bay, Namibia',images:['images/site-16.webp']},,,
+{id:'sunflower-self-catering',name:'Sunflower Self-Catering Accommodation (Namibia)',type:'Guest House',price:'N$857 / night',description:'A highly rated, modern self-catering stay in Walvis Bay.',facilities:'Self-catering rooms, Free parking, Airport shuttle',location:'Sunflower Self-Catering Accommodation, Walvis Bay, Namibia',images:['images/site-17.webp']},,,
+{id:'desert-sands-boutique-bb',name:'Desert Sands Boutique B&B | Self Catering (Namibia)',type:'Guest House',price:'N$889 / night',description:'A boutique self-catering stay with 22 spacious units, some with city and sand dune views.',facilities:'Self-catering units, City and dune views, Breakfast included, Parking included',location:'Desert Sands Boutique B&B, Swakopmund, Namibia',images:['images/site-18.webp']},,,
+{id:'a-la-mer-hotel',name:'A La Mer Hotel (Namibia)',type:'Hotel',price:'N$2,408 / night',description:'Steps from the beach and restaurants, with a rooftop terrace and secure 4x4 parking.',facilities:'Rooftop terrace, Free breakfast, Secure 4x4 parking with fridge power points',location:'A La Mer Hotel, Swakopmund, Namibia',images:['images/site-19.webp']},,,
+{id:'hansa-hotel-swakopmund',name:'Hansa Hotel Swakopmund (Namibia)',type:'Hotel',price:'N$1,217 / night',description:'A landmark 1905 hotel in the Swakopmund town center with a lush courtyard garden and formal dining room.',facilities:'Courtyard garden, Formal dining room, Wood-paneled bar',location:'Hansa Hotel Swakopmund, Swakopmund, Namibia',images:['images/site-20.webp']},,,
+{id:'tate-village',name:'TaTe Village (Namibia)',type:'Guest House',price:'N$648 / night',description:'A solar-powered eco-guesthouse in Windhoek West with a large rooftop sunset bar.',facilities:'Solar-powered, Rooftop sunset bar, Pool, Self-catering kitchens',location:'TaTe Village, Windhoek West, Namibia',images:['images/site-21.webp']},,,
+{id:'magnolia-house-and-gardens',name:'Magnolia House and Gardens (Namibia)',type:'Hotel',price:'N$571 / night',description:'A clean, budget-friendly stopover suited for 4x4s with rooftop tents.',facilities:'Outdoor pool, Covered parking, Rooftop-tent friendly',location:'Magnolia House and Gardens, Windhoek, Namibia',images:['images/site-22.webp']},,,
+{id:'kates-nest-guest-house',name:'Kate\'s Nest Guest House (Namibia)',type:'Guest House',price:'N$727 / night',description:'A quiet Academia suburb stay with rooms themed after Namibian towns.',facilities:'Outdoor pool, Thatched lapa bar, Communal braai facilities',location:'Kate\'s Nest Guest House, Academia, Windhoek, Namibia',images:['images/site-23.webp']},,,
+{id:'majestic-five-hotel',name:'Majestic Five Hotel',type:'Hotel',price:'P2,408 / night',description:'Best for full-scale 4-star resort amenities and corporate events. Located right on the A1 highway with 24-hour access.',facilities:'24-hour access, Conference facilities, Over 1,000 guest reviews',location:'Majestic Five Hotel, A1 highway, Palapye, Botswana',images:['images/site-24.webp']},,,
+{id:'desert-sands-hotel',name:'Desert Sands Hotel',type:'Hotel',price:'P2,293 / night',description:'Best for easy A1 stopovers and families needing an airport shuttle. Breakfast reviews are mixed, room-only may be worth considering.',facilities:'On-site Wimpy restaurant, Comfortable rooms, Airport shuttle',location:'Desert Sands Hotel, A1 highway, Palapye, Botswana',images:['images/site-25.webp']},,,
+{id:'voyager-inn-hotel',name:'Voyager Inn Hotel',type:'Hotel',price:'P783 / night',description:'Best for a quieter, modern hotel experience slightly away from the main highway bustle.',facilities:'Spotless tiled rooms, On-site restaurant, Free WiFi, 24-hour access',location:'Voyager Inn Hotel, Palapye, Botswana',images:['images/site-26.webp']},,
+{id:'majestic-court-hotel',name:'Majestic Court Hotel',type:'Hotel',price:'Contact for rates',description:'Best for traditional hotel stays with spacious rooms and attentive staff. Later 12:00 PM checkout than most local competitors.',facilities:'Spacious rooms, Attentive staff, Late checkout',location:'Majestic Court Hotel, Palapye, Botswana',images:['images/site-27.webp']},,,
+{id:'peaconwood-boutique-villa',name:'Peaconwood Boutique Villa',type:'Hotel',price:'P910 / night',description:'Best for upscale boutique comfort, business retreats, and on-site dining. 11 rooms; on-site parking is somewhat limited.',facilities:'Outdoor pool, Spa, Restaurant/bar, 50-seat conference facility',location:'Peaconwood Boutique Villa, Extension 4, Palapye, Botswana',images:['images/site-28.webp']},,,
+{id:'double-l-guest-lodge',name:'Double L Guest Lodge',type:'Lodge',price:'P898 / night',description:'Best for quiet executive stays and couples looking for privacy in Extension 3.',facilities:'Spacious rooms, Balconies, Breakfast included',location:'Double L Guest Lodge, Extension 3, Palapye, Botswana',images:['images/site-29.webp']},,,
+{id:'palapye-executive-inn',name:'Palapye Executive Inn',type:'Hotel',price:'P568 / night',description:'Best for travelers heading toward Goo Moremi Gorge or Khama Rhino Sanctuary who want reliable internet.',facilities:'Starlink WiFi, Pool area, VISA card accepted',location:'Palapye Executive Inn, Palapye, Botswana',images:['images/site-30.webp']},,,
+{id:'kandjos-bed-and-breakfast',name:'Kandjo\'s Bed and Breakfast',type:'Hotel',price:'P518 / night',description:'Best for early risers, pet owners, and travelers needing 24-hour kitchen/pickup access.',facilities:'Breakfast from 5:00 AM, Free WiFi, Free parking, Fitness center, Pet-friendly',location:'Kandjo\'s Bed and Breakfast, Palapye, Botswana',images:['images/site-31.webp']},,,
+{id:'bonjour-inn',name:'Bonjour Inn',type:'Guest House',price:'P498 / night',description:'Top-rated value and relaxation in Serorome Ward, consistently praised for immaculate rooms.',facilities:'Cold air conditioning, Friendly staff, Swimming pool',location:'Bonjour Inn, Serorome Ward, Palapye, Botswana',images:['images/site-32.webp']},,,
+{id:'oakwood-guest-house',name:'Oakwood Guest House',type:'Guest House',price:'P453 / night',description:'Best for Central Extension 4 convenience and secure parking, including for motorcycles.',facilities:'DStv, King/twin bed options, Meals on request, Secure parking',location:'Oakwood Guest House, Extension 4, Palapye, Botswana',images:['images/site-33.webp']},,,
+{id:'motseleng-guest-house',name:'Motseleng Guest House',type:'Guest House',price:'P440 / night',description:'Best for self-catering travelers on a tight budget near the main road.',facilities:'Shared kitchen with fridge/freezer, Wheelchair accessible, Airport shuttle',location:'Motseleng Guest House, Palapye, Botswana',images:['images/site-34.webp']},,,
+{id:'highlife',name:'High Life Guest House',type:'Guest House',price:'P400 / night',description:'',facilities:'Pool, Wifi, breakfast, bar, dstv',location:'13 Avenue & 37 Frikkie Meyer Street, Thabazimbi, Limpopo, South Africa',images:['images/site-35.webp']},,,
+{id:'oyster',name:'The Oyster',type:'Lodge',price:'P700/ night',description:'',facilities:'Free Wifi, Breakfast included, Bar, Garden, Pool',location:'',images:['images/site-36.webp']},,
+];
+
+const RATINGS={'glorious-home-guest-house':[4.7,13],'protea-hotel-pretoria-loftus-park':[4.6,1633],'sanctuary-mandela':[4.8,372],'african-pride-melrose-arch':[4.6,1426],'bnb-on-buckingham':[4.9,62],'mount-nelson-belmond-hotel':[4.7,3483],'labotessa-luxury-boutique-hotel':[4.8,227],'pepperclub-hotel':[4.5,2645],'radisson-cape-town-foreshore':[4.4,2867],'okaukuejo-resort':[3.5,1735],'larochelle-guesthouse':[4.2,97],'quiver-inn-guesthouse':[4.5,319],'horus-guesthouse':[4.1,56],'sunflower-self-catering':[4.6,90],'desert-sands-boutique-bb':[4.5,221],'a-la-mer-hotel':[4.3,485],'hansa-hotel-swakopmund':[4.6,905],'tate-village':[4.2,145],'magnolia-house-and-gardens':[4.1,23],'kates-nest-guest-house':[4.0,235],'majestic-five-hotel':[4.2,1026],'desert-sands-hotel':[3.7,309],'voyager-inn-hotel':[4.1,67],'majestic-court-hotel':[3.7,93],'peaconwood-boutique-villa':[4.2,118],'double-l-guest-lodge':[4.3,25],'palapye-executive-inn':[3.7,32],'kandjos-bed-and-breakfast':[4.1,13],'bonjour-inn':[4.5,67],'oakwood-guest-house':[4.2,13],'motseleng-guest-house':[3.9,28],'highlife':[3.8,13]};
+let state={listings:SEED.slice(),filter:'All'};
+
+function homeView(){
+  const featured=state.listings.slice(0,16);
+  return `
+  <section class="hero">
+    <div>
+      <h1>Stay somewhere that feels like it was chosen for you</h1>
+      <p class="lede">Africa Tourism Agency gathers hotels, guest houses and lodges worth staying at, with clear pricing and the facilities that matter laid out plainly.</p>
+      <div class="btnrow">
+        <a class="btn" onclick="go('accommodations')">View our stays</a>
+        <a class="btn ghost" onclick="go('about')">About the agency</a>
+      </div>
+    </div>
+    <div class="hero-art"><video src="video/hero.mp4" poster="images/site-37.jpg" preload="metadata" autoplay loop muted playsinline controls></video></div>
+  </section>
+  <hr class="rule">
+  <section class="block">
+    <div class="section-head"><h2>Featured stays</h2><p><a onclick="go('accommodations')" style="cursor:pointer">See all stays</a></p></div>
+    ${featured.length ? `<div class="stay-grid">${featured.map(listingCard).join('')}</div>` : `<div class="empty">No stays listed yet.</div>`}
+  </section>`;
+}
+function aboutView(){
+  return `
+  <section class="block">
+    <div class="about-grid">
+      <div>
+        <h2>A collection, not a chain</h2>
+        <p>Africa Tourism Agency started as a simple idea: make it easy to see what a hotel, guest house or lodge actually offers before you book it — the real price, the real facilities, no guesswork.</p>
+        <p>Every property listed here is reviewed directly so the Stays page reflects what's currently on offer rather than a brochure from last season.</p>
+        <blockquote>We would rather show one honest photo and a clear price than ten polished ones and a surprise at check-in.</blockquote>
+      </div>
+      <div>
+        <h3>What guides us</h3>
+        <ul class="principles">
+          <li>List only what we would book ourselves.</li>
+          <li>Keep pricing and facilities current, not aspirational.</li>
+          <li>Make it simple for a property to add or update its own listing.</li>
+          <li>Treat every guest house and lodge with the same care as the largest hotel.</li>
+        </ul>
+      </div>
+    </div>
+  </section>`;
+}
+function servicesView(){
+  return `<section class="block"><div class="section-head"><h2>Services</h2><p>Support across every stay in the collection</p></div>
+    <div class="svc-grid">${SERVICES.map(([t,d])=>`<div class="svc-card"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</div></section>`;
+}
+const cardCache=new Map();
+function listingCard(l,idx){
+  const eager=idx<3, key=l.id+(eager?"e":"l");
+  let html=cardCache.get(key);
+  if(!html){ html=buildCard(l,eager); cardCache.set(key,html); }
+  return html;
+}
+function buildCard(l,eager){
+  const media=(l.images&&l.images.length)?`<div class="stay-gallery">${l.images.map((src,i)=>`<img src="${src}" alt="${esc(l.name)} — photo ${i+1}" ${eager&&i===0?'fetchpriority="high"':'loading="lazy"'} decoding="async" onerror="this.remove()">`).join('')}</div>`:typeIcon(l.type);
+  const facilities=(l.facilities||'').split(',').map(s=>s.trim()).filter(Boolean);
+  return `<article class="stay-card">
+    <div class="stay-media">${media}</div>
+    <div class="stay-body">
+      <div class="stay-top"><h3>${esc(l.name)}</h3><span class="stay-price">${esc(l.price)}</span></div>
+      <p class="stay-type">${esc(l.type)}</p>
+      ${RATINGS[l.id]?`<p class="stay-rating" aria-label="Google rating ${RATINGS[l.id][0].toFixed(1)} out of 5 from ${RATINGS[l.id][1]} reviews">★ ${RATINGS[l.id][0].toFixed(1)} <span>· ${RATINGS[l.id][1].toLocaleString('en')} Google review${RATINGS[l.id][1]===1?'':'s'}</span></p>`:''}
+      <p class="stay-location"><strong>Location:</strong> ${esc(l.location||'Not yet verified')}</p>
+      ${l.contactNumbers&&l.contactNumbers.length?`<p class="stay-contact"><strong>Contact:</strong> ${l.contactNumbers.map(n=>`<a href="tel:${esc(n.replace(/\s/g,''))}">${esc(n)}</a>`).join(' / ')}</p>`:''}
+      ${l.id==='glorious-home-guest-house'?`<p class="stay-social"><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1A8LGyJ3DF/" target="_blank" rel="noopener noreferrer">Visit Glorious Home Guest House on Facebook ↗</a></p>`:''}
+      <p class="stay-desc">${esc(l.description||'')}</p>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.location||(`${l.name}, Botswana`))}" target="_blank" rel="noopener noreferrer">View location on Google Maps ↗</a>
+      ${facilities.length?`<ul class="chips">${facilities.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+    </div>
+  </article>`;
+}
+function accommodationsView(){
+  const types=['All', ...new Set(state.listings.map(l=>l.type).filter(Boolean))];
+  const shown=state.filter==='All'?state.listings:state.listings.filter(l=>l.type===state.filter);
+  return `<section class="block">
+    <div class="section-head"><h2>Stays</h2><p class="hint">Ratings from Google, as of December 2026</p>
+      <select class="filter" id="typeFilter">${types.map(t=>`<option ${t===state.filter?'selected':''}>${esc(t)}</option>`).join('')}</select>
+    </div>
+    ${shown.length?`<div class="stay-grid">${shown.map(listingCard).join('')}</div>`:`<div class="empty">No stays match that filter.</div>`}
+  </section>`;
+}
+const OKAVANGO=[
+  {src:'images/mokoro-on-the-delta.webp',title:'Mokoro on the delta',alt:'Guests glide through Okavango Delta waterways in a mokoro dugout canoe poled by local guides at sunset',text:'Glide silently through reed-lined channels in a traditional mokoro, poled by a local guide.',feature:true},
+  {src:'images/elephants-at-the-waterhole.webp',title:'Elephants at the waterhole',alt:'A family of elephants with a calf standing beside a waterhole in the Okavango Delta',text:'Herds come to drink and feed along the water\'s edge, calves tucked close to their mothers.'},
+  {src:'images/the-elusive-leopard.webp',title:'The elusive leopard',alt:'Close-up portrait of a leopard resting on a fallen log in the Okavango',text:'Patient game drives reward guests with sightings of this secretive big cat.'},
+  {src:'images/zebra-on-the-floodplains.webp',title:'Zebra on the floodplains',alt:'Herds of zebra grazing on golden grassland beneath tall trees in the Okavango',text:'Plains zebra gather in loose herds across the open, golden grasslands.'},
+  {src:'images/okavango-sunset.webp',title:'Okavango sunset',alt:'A glowing orange sun sets behind silhouetted acacia trees over the Okavango',text:'End every day with a sky that turns the whole delta red and gold.'}
+];
+const VICFALLS=[
+  {src:'images/the-smoke-that-thunders.webp',title:'The Smoke That Thunders',alt:'Victoria Falls pouring over a wide basalt cliff at sunset with rising mist',text:'The full width of the falls at golden hour, as spray rises from the gorge below.',feature:true},
+  {src:'images/rainbow-over-the-falls.webp',title:'Rainbow over the falls',alt:'A rainbow arching over Victoria Falls and the grassy cliff edge',text:'On bright days the mist throws a rainbow across the gorge.'},
+  {src:'images/standing-at-the-edge.webp',title:'Standing at the edge',alt:'Water surging over the lip of Victoria Falls beside a mist-filled chasm',text:'Feel the power of the Zambezi as it hurtles over the brink.'}
+];
+const KALAHARI=[
+  {src:'images/gemsbok-on-the-red-dunes.webp',title:'Gemsbok on the red dunes',alt:'A gemsbok with long straight horns standing on red Kalahari sand among dry grass',text:'The gemsbok is perfectly adapted to the desert, with its bold face markings and long straight horns.',feature:true},
+  {src:'images/weaver-nest-on-the-desert-plain.webp',title:'Weaver nest on the desert plain',alt:'A huge communal weaver bird nest hanging in a bare tree on a sandy desert plain with rocky hills behind',text:'Giant communal nests like this one are built by sociable weavers and can house many birds.'},
+  {src:'images/meerkat-lookouts.webp',title:'Meerkat lookouts',alt:'A group of meerkats standing upright on logs, keeping watch',text:'Meerkats take turns standing guard while the rest of the mob forages.'},
+  {src:'images/springbok-sparring.webp',title:'Springbok sparring',alt:'Two springbok locking horns on dry reddish ground',text:'Springbok males test their strength in head-to-head contests on the open plains.'},
+  {src:'images/dune-at-golden-hour.webp',title:'Dune at golden hour',alt:'A sand dune crest with wind-carved ripples in warm evening light',text:'Low evening light picks out every ripple on the dune crests.'},
+  {src:'images/patterns-in-the-sand.webp',title:'Patterns in the sand',alt:'Close-up of wind-formed ripples in golden sand',text:'The wind redraws the desert floor every day, leaving endless patterns underfoot.'}
+];
+function expFigure(x,cls,eager){
+  return `<figure class="${cls}"><img src="${x.src}" alt="${esc(x.alt)}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async"><figcaption><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></figcaption></figure>`;
+}
+function experiencesView(){
+  const feat=OKAVANGO.find(x=>x.feature), rest=OKAVANGO.filter(x=>!x.feature);
+  return `<section class="block">
+    <div class="section-head"><h2>Experiences</h2><p>Wildlife, water and wide skies across Botswana</p></div>
+  </section>
+  <hr class="rule">
+  <section class="block">
+    <div class="section-head"><h2>Okavango Retreat</h2><p><a onclick="go('accommodations')" style="cursor:pointer">See our stays</a></p></div>
+    <p class="exp-intro">The Okavango Delta is one of Africa\'s great wildlife regions. A stay here puts you among elephants, big cats and open floodplains, with mokoro trips and golden sunsets to close each day.</p>
+    ${expFigure(feat,'exp-feature exp-card',true)}
+    <div class="exp-grid">${rest.map(x=>expFigure(x,'exp-card',false)).join('')}</div>
+  </section>
+  <hr class="rule">
+  <section class="block">
+    <div class="section-head"><h2>Victoria Falls Visit</h2><p>One of the world\'s great waterfalls</p></div>
+    <p class="exp-intro">Victoria Falls, known locally as Mosi-oa-Tunya, the Smoke That Thunders, spans the Zambezi River on the Zambia\u2013Zimbabwe border. Walk the cliff-top paths, feel the spray and watch rainbows form in the gorge.</p>
+    ${expFigure(VICFALLS.find(x=>x.feature),'exp-feature exp-card',false)}
+    <div class="exp-grid">${VICFALLS.filter(x=>!x.feature).map(x=>expFigure(x,'exp-card',false)).join('')}</div>
+  </section>
+  <hr class="rule">
+  <section class="block">
+    <div class="section-head"><h2>Kalahari Trip</h2><p>Red dunes, big skies and desert wildlife</p></div>
+    <p class="exp-intro">The Kalahari covers much of Botswana, with red sand, dry grass and far horizons. Look for gemsbok, springbok and meerkats, and for the huge nests of sociable weavers in the trees.</p>
+    ${expFigure(KALAHARI.find(x=>x.feature),'exp-feature exp-card',false)}
+    <div class="exp-grid">${KALAHARI.filter(x=>!x.feature).map(x=>expFigure(x,'exp-card',false)).join('')}</div>
+    <div class="btnrow"><a class="btn" onclick="go('accommodations')">View our stays</a><a class="btn ghost" onclick="go('services')">Plan your experience</a></div>
+  </section>`;
+}
+function faqView(){
+  return `<section class="block"><div class="section-head"><h2>Frequently asked questions</h2></div>
+    ${FAQS.map(([q,a])=>`<details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+}
+
+const PAGES=['home','about','services','accommodations','experiences','faq'];
+let firstLoad=true, forceHome=true;
+function render(keepScroll){
+  if(firstLoad){ firstLoad=false; if(location.hash!=='#home'){ try{ history.replaceState(null,'',location.pathname+location.search+'#home'); }catch(e){} } }
+  let hash=(location.hash||'#home').slice(1);
+  if(forceHome){ hash='home'; forceHome=false; }
+  document.querySelectorAll('.navlink').forEach((a,i)=>{
+    a.classList.toggle('active', PAGES[i]===hash);
+  });
+  const app=document.getElementById('app');
+  if(hash==='about') app.innerHTML=aboutView();
+  else if(hash==='services') app.innerHTML=servicesView();
+  else if(hash==='accommodations') app.innerHTML=accommodationsView();
+  else if(hash==='experiences') app.innerHTML=experiencesView();
+  else if(hash==='faq') app.innerHTML=faqView();
+  else app.innerHTML=homeView();
+  wire(hash);
+  if(keepScroll!==true) window.scrollTo(0,0);
+}
+function go(page){ location.hash='#'+page; }
+function wire(hash){
+  if(hash==='accommodations'){
+    const tf=document.getElementById('typeFilter');
+    if(tf) tf.addEventListener('change', e=>{ state.filter=e.target.value; render(true); });
+  }
+}
+
+function simpleAnswer(q){
+  const low=q.toLowerCase();
+  for(const l of state.listings){ if(low.includes(l.name.toLowerCase())) return `${l.name} (${l.type}) is ${l.price}. ${l.description||''} Facilities: ${l.facilities||''}`; }
+  for(const [faqQ,faqA] of FAQS){ const key=faqQ.toLowerCase().split(' ').find(w=>w.length>5 && low.includes(w)); if(key) return faqA; }
+  for(const [t,d] of SERVICES){ if(low.includes(t.toLowerCase().split(' ')[0].toLowerCase())) return d; }
+  return null;
+}
+function addChatMsg(role,text){
+  const body=document.getElementById('chatBody');
+  const div=document.createElement('div');
+  div.className='chat-msg '+(role==='user'?'user':'bot');
+  div.textContent=text;
+  body.appendChild(div); body.scrollTop=body.scrollHeight;
+}
+function sendChat(e){
+  e.preventDefault();
+  const input=document.getElementById('chatInput');
+  const text=input.value.trim();
+  if(!text) return;
+  input.value='';
+  addChatMsg('user', text);
+  const ans=simpleAnswer(text);
+  addChatMsg('bot', ans || "I'm not sure about that one — please call +267 74 332 787 / +267 72 548 612 or email africatourismworldwide@gmail.com.");
+}
+function wireChat(){
+  const toggle=document.getElementById('chatToggle');
+  const panel=document.getElementById('chatPanel');
+  const close=document.getElementById('chatClose');
+  const form=document.getElementById('chatForm');
+  toggle.addEventListener('click', ()=>{
+    const open=panel.classList.toggle('open');
+    panel.setAttribute('aria-hidden', open?'false':'true');
+    if(open) document.getElementById('chatInput').focus();
+  });
+  close.addEventListener('click', ()=>{ panel.classList.remove('open'); panel.setAttribute('aria-hidden','true'); });
+  form.addEventListener('submit', sendChat);
+}
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+window.addEventListener('hashchange', ()=>render());
+wireChat();
+render();
+</script>
+</body>
+</html>
